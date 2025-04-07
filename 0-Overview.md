@@ -8,7 +8,7 @@
 
 ---
 
-## 🧱 Block 1: Set Up an Integrated Python Development Environment
+## 🧱 [Block 1: Set Up an Integrated Python Development Environment](https://github.com/KADI-Consortium/Python-Data-Gym/wiki/1-Block-1-%E2%80%90-Python-Environment-Setup)
 - Installing Python
 - Choosing an IDE (VS Code, JupyterLab, PyCharm)
 - Installing essential extensions

@@ -1,1 +1,0 @@
-# Block 8 - Interactive Graphics & Secure Coding with ChatGPT

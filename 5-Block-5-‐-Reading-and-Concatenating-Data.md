@@ -1,4 +1,4 @@
-# Block 5 - Reading and concatenating data
+# Block 5 - Reading and Concatenating Data
 ---
 ### 🗾 Slide 1: Overview – Reading Files
 - Many formats in climate/meteorology:

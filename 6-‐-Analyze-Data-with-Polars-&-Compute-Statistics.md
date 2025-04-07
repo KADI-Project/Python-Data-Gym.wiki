@@ -1,6 +1,4 @@
-# Block 6 ‐ Analyze Data with Polars & Compute Statistics
-
-## 6a Analyze Data with Polars
+# 6a - Analyze Data with Polars
 ---
 ### 🗾 Slide 1: Why Use Polars?
 - Designed for speed and low memory use
@@ -100,7 +98,7 @@ df.write_csv("output.csv")
 ✅ Bonus: try using a lazy pipeline
 
 ---
-## 6b Filtering, Aggregation and Statistics
+# 6b - Filtering, Aggregation and Statistics
 ---
 
 ### 🗾 Slide 1: Overview – What Are We Doing?

@@ -1,4 +1,6 @@
-# Block 6a ‐ Analyze Data with Polars & Compute Statistics
+# Block 6 ‐ Analyze Data with Polars & Compute Statistics
+
+## 6a Analyze Data with Polars
 ---
 ### 🗾 Slide 1: Why Use Polars?
 - Designed for speed and low memory use
@@ -45,6 +47,7 @@ df = df.with_columns([
 df.sort("timestamp")
 ```
 ✅ Convert string timestamps
+
 ✅ Useful for time series and plotting
 
 ---
@@ -72,6 +75,7 @@ df.null_count()
 df = df.drop_nulls()
 ```
 ✅ Check and handle missing values
+
 ✅ Optionally fill, interpolate, or flag
 
 ---
@@ -80,13 +84,20 @@ df = df.drop_nulls()
 df.write_csv("output.csv")
 ```
 ✅ Save filtered or processed datasets
+
 ✅ Use for visualization or further steps
 
 ---
 ### 🗾 Slide 10: Hands-On Tasks
 ✅ Load and preview a dataset
+
 ✅ Filter by variable or date
+
 ✅ Add a derived column
+
 ✅ Group and summarize data
+
 ✅ Bonus: try using a lazy pipeline
+
+## 6b Aggregation and Statistics
 

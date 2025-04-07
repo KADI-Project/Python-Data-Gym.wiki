@@ -1,5 +1,4 @@
-# Block 7 - Visualization Essentials & Simple Maps
-## 7a - Visualization Best Practice
+# 7a - Visualization Best Practice
 ---
 ### 🗾 Slide 1: Why Visualize Data?
 - Spot trends, outliers, gaps
@@ -91,8 +90,8 @@ sns.boxplot(x="month", y="temperature", data=df.to_pandas())
 
 ✅ Identify a bad plot and improve it
 
-
-## 7b - Simple Graphics
+---
+# 7b - Simple Graphics
 ---
 ### 🗾 Slide 1: What Are Simple Graphics?
 - Time series plots, scatter plots, box plots

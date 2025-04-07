@@ -64,7 +64,7 @@
 
 ---
 
-## 🧱 [Block 6: Analyze Data with Polars + Compute Statistics](https://github.com/KADI-Consortium/Python-Data-Gym/wiki/6-Block-6-%E2%80%90-Analyze-Data-with-Polars---Compute-Statistics)
+## 🧱 [Block 6: Analyze Data with Polars + Compute Statistics](https://github.com/KADI-Consortium/Python-Data-Gym/wiki/6-Block-6-%E2%80%90-Analyze-Data-with-Polars-&-Compute-Statistics)
 - Polars vs pandas
 - Data types and schema validation
 - Filtering, slicing, sorting

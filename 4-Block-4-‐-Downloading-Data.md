@@ -1,4 +1,4 @@
-# Block 4 - Downloading data
+# Block 4 - Downloading Data
 ---
 ### 🗾 Slide 1: Overview – Getting Your Data
 - Climate/meteorological data often stored online

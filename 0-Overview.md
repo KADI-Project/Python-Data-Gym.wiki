@@ -50,7 +50,13 @@
 - Organizing downloads
 - Tips for automation and reproducibility
 - Hands-on: download a dataset from a public server
-- Correct handling of secrets!!
+
+- 🔐 Dealing with secrets:
+  - Avoiding hardcoded passwords
+  - Using `.env` files and `dotenv`
+  - GitHub secrets and environment variables
+- Hands-on: make an interactive plot + use `.env` securely
+
 ---
 
 ## 🧱 [Block 5: Read and Concatenate Data Files](https://github.com/KADI-Consortium/Python-Data-Gym/wiki/5-Block-5-%E2%80%90-Reading-and-Concatenating-Data)
@@ -91,9 +97,5 @@
 - Using sliders, tooltips, hover info
 - Prompts for ChatGPT to write/repair code
 - Ethics of using AI coding assistants
-- 🔐 Dealing with secrets:
-  - Avoiding hardcoded passwords
-  - Using `.env` files and `dotenv`
-  - GitHub secrets and environment variables
-- Hands-on: make an interactive plot + use `.env` securely
+- Hands-on: make an interactive plot
 

@@ -20,7 +20,7 @@
 
 ---
 
-## 🧱 Block 2: Understand and Set Up Virtual Environments
+## 🧱 [Block 2: Understand and Set Up Virtual Environments](https://github.com/KADI-Consortium/Python-Data-Gym/wiki/0-Overview#-block-2-understand-and-set-up-virtual-environments)
 - Why use virtual environments
 - Creating and activating with `venv`
 - Installing and freezing dependencies

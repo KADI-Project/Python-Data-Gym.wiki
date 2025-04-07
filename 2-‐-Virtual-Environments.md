@@ -1,4 +1,3 @@
-Block 2 - Virtual Environments
 ---
 ### 🗾 Slide 1: Why Virtual Environments?
 - Avoid dependency conflicts between projects

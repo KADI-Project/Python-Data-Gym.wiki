@@ -1,6 +1,6 @@
 # Block 4 - Downloading Data & Handling of Secrets
 
-## Downloading Data
+## 4a Downloading Data
 ---
 ### 🗾 Slide 1: Overview – Getting Your Data
 - Climate/meteorological data often stored online
@@ -107,7 +107,7 @@ data/
 
 ✅ Organize your data folder
 
-## Handling of Secrets
+## 4b Handling of Secrets
 ---
 ### 🗾 Slide 1: Why Secrets Matter
 - Secrets = passwords, API keys, tokens, credentials

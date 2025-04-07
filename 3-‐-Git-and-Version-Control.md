@@ -1,4 +1,3 @@
-# Block 3 - Git and Version Control
 ---
 ### 🗾 Slide 1: Why Version Control?
 - Track changes over time

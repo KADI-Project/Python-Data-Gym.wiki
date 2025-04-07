@@ -81,18 +81,18 @@
 
 ---
 
-## 🧱 [Block 7: Visualization Essentials + Simple Maps](https://github.com/KADI-Consortium/Python-Data-Gym/wiki/7-Block-7-%E2%80%90-Visualization-Essentials-&-Simple-Maps)
+## 🧱 [Block 7: Visualization Essentials](https://github.com/KADI-Consortium/Python-Data-Gym/wiki/7-Block-7-%E2%80%90-Visualization-Essentials)
 - What makes a good climate plot?
 - `matplotlib`, `seaborn`, `plotly` basics
 - Time series, scatter plots, box plots
 - Color scales, transparency, and labeling
-- Basic mapping with `cartopy`, `geopandas`
 - Hands-on: recreate a reference climate figure
 
 ---
 
-## 🧱 [Block 8: Interactive Graphics + Secure Coding with ChatGPT](https://github.com/KADI-Consortium/Python-Data-Gym/wiki/8-Block-8-%E2%80%90-Interactive-Graphics-&-Secure-Coding-with-ChatGPT)
-- Interactive plots with `plotly`, `altair`
+## 🧱 [Block 8: Maps, Interactive Graphics & Coding with ChatGPT](https://github.com/KADI-Consortium/Python-Data-Gym/wiki/8-Block-8-%E2%80%90-Maps,-Interactive-Graphics-&-Coding-with-ChatGPT)
+- Basic mapping with `cartopy`, `geopandas`
+- Interactive plots and maps with `plotly`, `bokeh`
 - Embedding in dashboards
 - Using sliders, tooltips, hover info
 - Prompts for ChatGPT to write/repair code

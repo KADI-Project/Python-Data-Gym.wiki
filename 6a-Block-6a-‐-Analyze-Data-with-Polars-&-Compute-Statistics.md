@@ -1,4 +1,4 @@
-# Block 6 ‐ Analyze Data with Polars & Compute Statistics
+# Block 6a ‐ Analyze Data with Polars & Compute Statistics
 ---
 ### 🗾 Slide 1: Why Use Polars?
 - Designed for speed and low memory use

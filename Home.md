@@ -1,5 +1,7 @@
 Welcome to the Python & Data Gym wiki!
 
+Authors: joerg.klausen@meteoswiss, with help from Chat-GPT
+
 # Background
 KADI endeavors to strengthen the foundations for climate and atmospheric services. Services typically consist of the dissemination of information in formats appropriate for the intended use. This may include summary statistics of data, visualizations of data, trends of time series data, maps of gridded data, etc. These data may originate from surface- or space-based instrumental measurements or human observations, or they may be model output or even census-based. The modern approach to turn data into information and services – repeatedly and consistently – involves data management, analysis and automation. Scripting languages like Python (and R) are the open-source tools of the trade. Their efficient use requires a basic understanding of the language itself, including important libraries / packages that are available, but also of the setup of the compute environment. These competences are not normally part of the normal curriculum of meteorologists or technicians involved in operating measurement systems.
 

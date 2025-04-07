@@ -8,7 +8,7 @@
 
 ---
 
-## 🧱 [Block 1: Set Up an Integrated Python Development Environment](https://github.com/KADI-Consortium/Python-Data-Gym/wiki/1-Block-1-%E2%80%90-Python-Environment-Setup)
+## 🧱 [Block 1: Set Up an Integrated Python Development Environment](https://github.com/KADI-Consortium/Python-Data-Gym/wiki/1-%E2%80%90-Python-Environment-Setup)
 - Installing Python
 - Choosing an IDE (VS Code, JupyterLab, PyCharm)
 - Installing essential extensions
@@ -20,7 +20,7 @@
 
 ---
 
-## 🧱 [Block 2: Understand and Set Up Virtual Environments](https://github.com/KADI-Consortium/Python-Data-Gym/wiki/2-Block-2-%E2%80%90-Virtual-Environments)
+## 🧱 [Block 2: Understand and Set Up Virtual Environments](https://github.com/KADI-Consortium/Python-Data-Gym/wiki/2-%E2%80%90-Virtual-Environments)
 - Why use virtual environments
 - Creating and activating with `venv`
 - Installing and freezing dependencies
@@ -31,7 +31,7 @@
 
 ---
 
-## 🧱 [Block 3: Use Git to Version and Share Code](https://github.com/KADI-Consortium/Python-Data-Gym/wiki/3-Block-3-%E2%80%90-Git-and-Version-Control)
+## 🧱 [Block 3: Use Git to Version and Share Code](https://github.com/KADI-Consortium/Python-Data-Gym/wiki/3-%E2%80%90-Git-and-Version-Control)
 - Introduction to version control
 - Git commands: `init`, `add`, `commit`, `push`
 - Creating and using GitHub repositories
@@ -42,7 +42,7 @@
 
 ---
 
-## 🧱 [Block 4: Access Remote Data (FTP, Internet, APIs) & Handling of Secrets](https://github.com/KADI-Consortium/Python-Data-Gym/wiki/4-Block-4-%E2%80%90-Downloading-Data-&-Handling-of-Secrets)
+## 🧱 [Block 4: Access Remote Data (FTP, Internet, APIs) & Handling of Secrets](https://github.com/KADI-Consortium/Python-Data-Gym/wiki/4-%E2%80%90-Downloading-Data-&-Handling-of-Secrets)
 - Sources of meteorological/climate data
 - Downloading via `requests`, `urllib`, `ftplib`
 - Authenticating with tokens/headers
@@ -59,7 +59,7 @@
 
 ---
 
-## 🧱 [Block 5: Read and Concatenate Data Files](https://github.com/KADI-Consortium/Python-Data-Gym/wiki/5-Block-5-%E2%80%90-Reading-and-Concatenating-Data)
+## 🧱 [Block 5: Read and Concatenate Data Files](https://github.com/KADI-Consortium/Python-Data-Gym/wiki/5-%E2%80%90-Reading-and-Concatenating-Data)
 - File formats: CSV, JSON, Excel, NetCDF
 - Reading with `polars`, `pandas`, `xarray`
 - Scanning folders with `pathlib`, `glob`
@@ -70,7 +70,7 @@
 
 ---
 
-## 🧱 [Block 6: Analyze Data with Polars + Compute Statistics](https://github.com/KADI-Consortium/Python-Data-Gym/wiki/6-Block-6-%E2%80%90-Analyze-Data-with-Polars-&-Compute-Statistics)
+## 🧱 [Block 6: Analyze Data with Polars + Compute Statistics](https://github.com/KADI-Consortium/Python-Data-Gym/wiki/6-%E2%80%90-Analyze-Data-with-Polars-&-Compute-Statistics)
 - Polars vs pandas
 - Data types and schema validation
 - Filtering, slicing, sorting
@@ -81,7 +81,7 @@
 
 ---
 
-## 🧱 [Block 7: Visualization Essentials](https://github.com/KADI-Consortium/Python-Data-Gym/wiki/7-Block-7-%E2%80%90-Visualization-Essentials)
+## 🧱 [Block 7: Visualization Essentials](https://github.com/KADI-Consortium/Python-Data-Gym/wiki/7-%E2%80%90-Visualization-Essentials)
 - What makes a good climate plot?
 - `matplotlib`, `seaborn`, `plotly` basics
 - Time series, scatter plots, box plots
@@ -90,7 +90,7 @@
 
 ---
 
-## 🧱 [Block 8: Maps, Interactive Graphics & Coding with ChatGPT](https://github.com/KADI-Consortium/Python-Data-Gym/wiki/8-Block-8-%E2%80%90-Maps,-Interactive-Graphics-&-Coding-with-ChatGPT)
+## 🧱 [Block 8: Maps, Interactive Graphics & Coding with ChatGPT](https://github.com/KADI-Consortium/Python-Data-Gym/wiki/8-%E2%80%90-Maps,-Interactive-Graphics-&-Coding-with-ChatGPT)
 - Basic mapping with `cartopy`, `geopandas`
 - Interactive plots and maps with `plotly`, `bokeh`
 - Embedding in dashboards

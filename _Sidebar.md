@@ -1,1 +1,0 @@
-[Home](https://github.com/KADI-Consortium/Python-Data-Gym/wiki)

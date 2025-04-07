@@ -1,6 +1,4 @@
-# Block 8 - Maps, Interactive Graphics & Secure Coding with ChatGPT
-
-## 8a Maps and Interactive Graphs
+# 8a - Maps and Interactive Graphs
 ---
 ### 🗾 Slide 1: Why Plot Maps and Interactive Graphics?
 - Show spatial distribution
@@ -132,8 +130,8 @@ m.save("map.html")
 
 ✅ Color points by temperature or other variable
 
-
-## 8b Coding with ChatGPT
+---
+# 8b - Coding with ChatGPT
 ---
 ### 🤖 Slide 1: Using ChatGPT to Write Code
 - Ask for: bug fixes, code snippets, example plots

@@ -1,4 +1,3 @@
-# Block 1 - Python Environment Setup
 ---
 ### 🗾 Slide 1: Welcome & Objectives
 - Set up a Python development environment for data analysis

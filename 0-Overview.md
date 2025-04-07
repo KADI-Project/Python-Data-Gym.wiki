@@ -42,7 +42,7 @@
 
 ---
 
-## 🧱 Block 4: Access Remote Data (FTP, Internet, APIs)
+## 🧱 [Block 4: Access Remote Data (FTP, Internet, APIs)](https://github.com/KADI-Consortium/Python-Data-Gym/wiki/0-Overview#-block-4-access-remote-data-ftp-internet-apis)
 - Sources of meteorological/climate data
 - Downloading via `requests`, `urllib`, `ftplib`
 - Authenticating with tokens/headers

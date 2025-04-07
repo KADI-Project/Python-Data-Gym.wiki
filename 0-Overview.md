@@ -31,7 +31,7 @@
 
 ---
 
-## 🧱 Block 3: Use Git to Version and Share Code
+## 🧱 [Block 3: Use Git to Version and Share Code](https://github.com/KADI-Consortium/Python-Data-Gym/wiki/0-Overview#-block-3-use-git-to-version-and-share-code)
 - Introduction to version control
 - Git commands: `init`, `add`, `commit`, `push`
 - Creating and using GitHub repositories

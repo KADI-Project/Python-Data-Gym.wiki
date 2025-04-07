@@ -64,7 +64,7 @@
 
 ---
 
-## 🧱 [Block 6: Analyze Data with Polars + Compute Statistics]()
+## 🧱 [Block 6: Analyze Data with Polars + Compute Statistics](https://github.com/KADI-Consortium/Python-Data-Gym/wiki/6-Block-6-%E2%80%90-Analyze-Data-with-Polars---Compute-Statistics)
 - Polars vs pandas
 - Data types and schema validation
 - Filtering, slicing, sorting
@@ -75,7 +75,7 @@
 
 ---
 
-## 🧱 [Block 7: Visualization Basics + Simple Maps]()
+## 🧱 [Block 7: Visualization Basics + Simple Maps](https://github.com/KADI-Consortium/Python-Data-Gym/wiki/7-Block-7-%E2%80%90-Visualization-Basics-&-Simple-Maps)
 - What makes a good climate plot?
 - `matplotlib`, `seaborn`, `plotly` basics
 - Time series, scatter plots, box plots
@@ -85,7 +85,7 @@
 
 ---
 
-## 🧱 [Block 8: Interactive Graphics + Secure Coding with ChatGPT]()
+## 🧱 [Block 8: Interactive Graphics + Secure Coding with ChatGPT](https://github.com/KADI-Consortium/Python-Data-Gym/wiki/8-Block-8-%E2%80%90-Interactive-Graphics-&-Secure-Coding-with-ChatGPT)
 - Interactive plots with `plotly`, `altair`
 - Embedding in dashboards
 - Using sliders, tooltips, hover info

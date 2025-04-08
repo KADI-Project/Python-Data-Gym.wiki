@@ -1,3 +1,11 @@
+## github handles
+- Jörg Klausen: @joergklausen
+- Sarina Danioth: @
+- Vincent Odongo: @fluxpath
+- Syprose Nyadida:
+- ...
+
+
 ## Useful web sites
 - Real Python !!!!
    - https://realpython.com/python-format-mini-language/#f-strings

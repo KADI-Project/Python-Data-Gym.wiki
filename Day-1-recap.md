@@ -24,7 +24,7 @@ Key Git Commands:
 •	git add – stages changes
 •	git commit – saves changes to local repository
 •	git clone – copies a remote repository
-•	git fetch – updates your local repo with changes from a remote
+•	git pull – updates your local repo with changes from a remote
 For quick reference, you can download the Git cheat sheet:
 👉 [Git Cheat Sheet](https://education.github.com/git-cheat-sheet-education.pdf)
 Synchronization Process:

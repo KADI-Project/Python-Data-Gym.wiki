@@ -1,7 +1,7 @@
 ## Sunday - Vincent, Peterson
 
 
-## Monday - Lewis, Silas, Mathew
+## Monday - Levis, Silas, Mathew
 
 
 ## Tuesday - Syprose, Njiru

@@ -1,4 +1,6 @@
-Day One Report: Setting Up Python Development Environment
+Day One Report: # # REPORT PREPARED BY Peterson and Vincent
+
+Setting Up Python Development Environment
 Introduction, workshop objectives. 
 1. Downloading Python
 •	Website: https://www.python.org/

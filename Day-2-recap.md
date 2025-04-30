@@ -1,1 +1,0 @@
-[PDF](https://github.com/KADI-Project/Python-Data-Gym/blob/main/misc/KADI%20TRAINING-5.pdf)

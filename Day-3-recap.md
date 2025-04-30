@@ -1,1 +1,0 @@
-[PDF](https://github.com/KADI-Project/Python-Data-Gym/blob/main/misc/DAY%203%20REPORT_Python%20Gym_Kapiti.pdf)

@@ -115,7 +115,7 @@ Used for mathematical calculations.
 [PDF](https://github.com/KADI-Project/Python-Data-Gym/blob/main/misc/KADI%20TRAINING-5.pdf)
 
 ## Tuesday (Day 3) Report
-
+[PDF](https://github.com/KADI-Project/Python-Data-Gym/blob/main/misc/DAY%203%20REPORT_Python%20Gym_Kapiti.pdf)
 
 ## Wednesday (Day 4) Report
 

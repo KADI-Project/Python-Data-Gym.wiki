@@ -1,6 +1,7 @@
-Day One Report: # # REPORT PREPARED BY Peterson and Vincent
+## Sunday (Day 1) Report
+REPORT PREPARED BY Peterson and Vincent
 
-Setting Up Python Development Environment
+### Setting Up Python Development Environment
 Introduction, workshop objectives. 
 1. Downloading Python
 •	Website: https://www.python.org/
@@ -76,13 +77,13 @@ print(msg)
 if msg==” Kapiti is in Kenya”:
 	print(“lets visit Kapiti ”)
 
-Key Notes:
+### Key Notes:
 •	Variables use underscores _ instead of spaces.
 •	Strings are enclosed in double quotes ""
 •	The print() function displays output.
 •	The if statement ends with a colon :
 •	Indentation is critical in Python to define code blocks.
-Conclusion:
+### Conclusion:
 On Day One, we successfully:
 •	Set up Python, VS Code, and Git.
 •	Created a GitHub account and repository.
@@ -109,3 +110,15 @@ Used for mathematical calculations.
 %	 (Modulus - remainder of division)
 //	 (Floor division - quotient without decimal part)
 **	 (Exponentiation)
+
+## Monday (Day 2) Report
+
+
+## Tuesday (Day 3) Report
+
+
+## Wednesday (Day 4) Report
+
+
+## Thursday (Day 5) Report
+

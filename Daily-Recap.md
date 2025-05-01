@@ -1,4 +1,4 @@
-## Sunday (Day 1) Report
+## Sunday (Day 1) Report - Vincent, Peterson
 REPORT PREPARED BY Peterson and Vincent
 
 ### Setting Up Python Development Environment

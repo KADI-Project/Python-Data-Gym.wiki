@@ -1,7 +1,7 @@
 ![Group photo in front of Kapiti Guesthouse](https://github.com/KADI-Project/Python-Data-Gym/blob/main/misc/GroupPhoto.jpeg)
 
 ## github handles
-- Jörg Klausen: [https:/github.com/joergklausen](joergklausen)
+- Jörg Klausen: [https:/github.com/joergklausen](./joergklausen)
 - Sarina Danioth: [https:/github.com/sdanioth](https:/github.com/sdanioth)
 - Vincent Odongo: [joergklausenhttps:/github.com/fluxpath](joergklausenhttps:/github.com/fluxpath)
 - Syprose Nyadida: [https:/github.com/syproseodhiambo](https:/github.com/syproseodhiambo)

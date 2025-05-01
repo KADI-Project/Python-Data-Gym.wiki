@@ -111,14 +111,14 @@ Used for mathematical calculations.
 //	 (Floor division - quotient without decimal part)
 **	 (Exponentiation)
 
-## Monday (Day 2) Report
+## Monday (Day 2) Report - Levis, Silas, Mathew
 [PDF](https://github.com/KADI-Project/Python-Data-Gym/blob/main/misc/KADI%20TRAINING-5.pdf)
 
-## Tuesday (Day 3) Report
+## Tuesday (Day 3) Report - Syprose, Njiru
 [PDF](https://github.com/KADI-Project/Python-Data-Gym/blob/main/misc/DAY%203%20REPORT_Python%20Gym_Kapiti.pdf)
 
-## Wednesday (Day 4) Report
+## Wednesday (Day 4) Report - Recha, Dorcas
 
 
-## Thursday (Day 5) Report
+## Thursday (Day 5) Report - Francis, Brayson
 

@@ -121,4 +121,4 @@ Used for mathematical calculations.
 
 
 ## Thursday (Day 5) Report - Francis, Brayson
-
+[PDF](https://github.com/KADI-Project/Python-Data-Gym/blob/main/misc/KADI_RECAP-THURSDAY-1STMAY025.pdf)

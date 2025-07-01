@@ -89,3 +89,7 @@ Time|Item
 1230-1330	|Final discussion, reflections, outlook
 1330-1430	|[Lunch]
 Adjourn and travel home
+
+## Follow-UP
+The team was interested in regular exchange after the training course.
+See [Follow-Up](https://github.com/KADI-Project/Python-Data-Gym/wiki/Follow%E2%80%90Up) for the follow-up meetings.

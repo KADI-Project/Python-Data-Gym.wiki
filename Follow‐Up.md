@@ -1,4 +1,4 @@
-## 2025-06-11 8-9 UTC
+## 2025-07-04 8-9 UTC
 
 ### Agenda
 - Welcome (jkl, 5')
@@ -10,3 +10,6 @@
     - ...
 - Topics for next meeting (all, 5')
 - Next meeting: 13 August 8-9 UTC (or 20 August 8-9 UTC)
+
+## Notes
+- 

@@ -9,7 +9,7 @@
     - ...
     - ...
 - Topics for next meeting (all, 5')
-- Next meeting: 13 August 8-9 UTC (or 20 August 8-9 UTC)
+- Next meeting: 15 August 8-9 UTC
 
 ## Notes
 - 

@@ -11,5 +11,21 @@
 - Topics for next meeting (all, 5')
 - Next meeting: 15 August 8-9 UTC
 
-## Notes
+### Notes
+- Poor attendance, but a good discussion on classes in Python
+
+***
+## 2025-08-15 8-9 UTC
+
+### Agenda
+- Welcome (jkl, 5')
+- List of attendance, selection of rapporteur (5')
+- Round-table to share expectations, level of engagement (15')
+- Presentations by participants (15')
+    - ...
+    - ...
+- Topics for next meeting (all, 5')
+- Next meeting: 19 September 8-9 UTC
+
+### Notes
 - 

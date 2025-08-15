@@ -28,4 +28,4 @@
 - Next meeting: 19 September 8-9 UTC
 
 ### Notes
-- 
+- No attendance, but a few expressions of interest for the next meeting. This next meeting will be the last attempt by @joergklausen to establish this forum.

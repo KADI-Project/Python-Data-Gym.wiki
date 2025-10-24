@@ -54,4 +54,6 @@
   - can we write proposals together to acquire more funds?
 - Jörg presented the ez_flag_data.py tool (https://github.com/MeteoSwiss/gawkenya.git)
 
-
+## 2025-10-24 8-9 UTC
+- No participation
+- Invitation through Whatsapp calling on anyone to organize the next meeting, scheduled for 21 Nov 9-10 UTC.
